@@ -13,7 +13,7 @@ This repository contains the complete ROS2 (Humble) simulation and control syste
 ## Requirements
 - **ROS2 Humble** on Ubuntu 22.04  
 - **Nav2** and **MoveIt2**  
-- Gazebo (Fortress or Garden)
+- Docker
 - Python 3.10
 
 ## Build Instructions
